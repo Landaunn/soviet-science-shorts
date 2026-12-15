@@ -9,7 +9,7 @@
 <table align="left">
 <tr><td align="center" width="400">
 
-https://github.com/user-attachments/assets/d65ad046-e253-4d94-852d-f95c2eb65c01
+https://github.com/user-attachments/assets/494cc214-efb2-4aab-a196-78f12d7e33ec
 
 **The Institute of One Last Bet**<br>Khmara · 1:50 · [MP4](https://landaunn.github.io/soviet-science-shorts/kazik.mp4)
 
@@ -19,7 +19,7 @@ https://github.com/user-attachments/assets/d65ad046-e253-4d94-852d-f95c2eb65c01
 <table align="left">
 <tr><td align="center" width="400">
 
-https://github.com/user-attachments/assets/64c2fffd-3d55-4f3a-9ca6-b468a625d7d3
+https://github.com/user-attachments/assets/c575f54c-6c88-4965-b331-825bd44bd008
 
 **Miami, Day One of the G20**<br>Levitan · 1:46 · [MP4](https://landaunn.github.io/soviet-science-shorts/miami.mp4)
 
