@@ -6,11 +6,28 @@
 
 **Ретрограднаучфильм** turns a question into a short film in the style of Soviet educational TV. Your agent writes the script, animates diagrams and renders a 4:3 MP4 with Russian narration and music.
 
-| [![A lab assistant tries his luck at a slot machine](examples/kazik.jpg)](https://landaunn.github.io/soviet-science-shorts/kazik.mp4) | [![Miami skyline at sunset](examples/miami.jpg)](https://landaunn.github.io/soviet-science-shorts/miami.mp4) |
-|:---:|:---:|
-| [The Institute of One Last Bet](https://landaunn.github.io/soviet-science-shorts/kazik.mp4) · Khmara · 1:50 | [Miami, Day One of the G20](https://landaunn.github.io/soviet-science-shorts/miami.mp4) · Levitan · 1:47 |
+<table align="left">
+<tr><td align="center" width="400">
 
-Both films use synthetic voices generated locally with Qwen3-TTS. [Episode notes and sources (in Russian)](examples/README.md)
+https://github.com/user-attachments/assets/d65ad046-e253-4d94-852d-f95c2eb65c01
+
+**The Institute of One Last Bet**<br>Khmara · 1:50 · [MP4](https://landaunn.github.io/soviet-science-shorts/kazik.mp4)
+
+</td></tr>
+</table>
+
+<table align="left">
+<tr><td align="center" width="400">
+
+https://github.com/user-attachments/assets/64c2fffd-3d55-4f3a-9ca6-b468a625d7d3
+
+**Miami, Day One of the G20**<br>Levitan · 1:46 · [MP4](https://landaunn.github.io/soviet-science-shorts/miami.mp4)
+
+</td></tr>
+</table>
+<br clear="both">
+
+Unmute for Russian narration and music. Both voices are synthesized locally with Qwen3-TTS. [Episode notes and sources (in Russian)](examples/README.md)
 
 ## Install
 
