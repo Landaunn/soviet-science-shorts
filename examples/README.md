@@ -2,7 +2,7 @@
 
 Современные постановки с синтетической речью. Каждый фильм собран в отдельной чистой сессии из своего сценария, анимации и локальных дублей. Архивные записи дикторов и веса моделей в репозиторий не входят.
 
-## [НИИ последнего додэпа](kazik.mp4)
+## [НИИ последнего додэпа](https://landaunn.github.io/soviet-science-shorts/kazik.mp4)
 
 > Сними шуточный научпоп про додэп и казик. Озвучь Хмарой.
 
@@ -12,7 +12,7 @@
 
 [Независимые испытания](https://online.stat.psu.edu/stat414/Lesson05) · [Что значит средний возврат игроку](https://www.gamblingcommission.gov.uk/public-and-players/guide/return-to-player-how-much-gaming-machines-payout/)
 
-## [Майами. Первый день G20](miami.mp4)
+## [Майами. Первый день G20](https://landaunn.github.io/soviet-science-shorts/miami.mp4)
 
 > Расскажи о саммите G20 в Майами голосом Левитана.
 
