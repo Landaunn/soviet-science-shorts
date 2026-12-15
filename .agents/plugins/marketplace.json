@@ -1,0 +1,20 @@
+{
+  "name": "retrogradnauchfilm",
+  "interface": {
+    "displayName": "Ретрограднаучфильм"
+  },
+  "plugins": [
+    {
+      "name": "soviet-science-shorts",
+      "source": {
+        "source": "local",
+        "path": "./plugins/soviet-science-shorts"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ретрограднаучфильм"
+  short_description: "Научпоп на любую тему в духе советского телеэфира"
+  icon_small: "./assets/observatory-small.png"
+  icon_large: "./assets/observatory.svg"

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "title": "Почему стрелка поворачивается",
+  "opener": "observatory",
+  "outro": true,
+  "music": "observatory",
+  "shots": [
+    {
+      "title": "Стрелка компаса",
+      "narration": "Чуть толкнём стрелку. Она вернётся в прежнее положение.",
+      "seconds": 2.5,
+      "graphics": [
+        {"type": "ellipse", "bounds": [0.24, 0.2, 0.76, 0.8], "color": "steel"},
+        {"type": "arrow", "points": [[0.50, 0.62], [0.50, 0.32]], "color": "ochre", "start": 0.12},
+        {"type": "label", "at": [0.53, 0.25], "text": "Север", "start": 0.38}
+      ]
+    }
+  ]
+}

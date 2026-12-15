@@ -1,0 +1,14 @@
+{
+  "name": "soviet-science-shorts",
+  "version": "0.2.0",
+  "description": "Turn a topic into a short Soviet-style science film with an animated explanation and Russian narration.",
+  "skills": "./skills/",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "Ретрограднаучфильм",
+    "shortDescription": "Советский научпоп",
+    "logo": "./assets/observatory.png",
+    "composerIcon": "./assets/observatory-small.png",
+    "category": "Productivity"
+  }
+}

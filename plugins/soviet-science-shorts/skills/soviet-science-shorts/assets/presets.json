@@ -1,0 +1,19 @@
+{
+  "opener": [
+    "observatory",
+    "film",
+    "tv"
+  ],
+  "music": {
+    "observatory": "music/observatory.opus",
+    "workshop": "music/workshop.opus",
+    "newsreel": "music/newsreel.opus"
+  },
+  "defaults": {
+    "signal": "vhs-plus",
+    "opener": "observatory",
+    "music": "observatory",
+    "voice": "khmara",
+    "outro": true
+  }
+}

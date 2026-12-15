@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "soviet-science-shorts",
+  "version": "0.2.0",
+  "description": "Turn a topic into a short Soviet-style science film with an animated explanation and Russian narration.",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Ретрограднаучфильм",
+        "shortDescription": "Советский научпоп",
+        "logo": "./assets/observatory.png",
+        "composerIcon": "./assets/observatory-small.png",
+        "longDescription": "Из вопроса в короткий фильм со схемами, русской озвучкой и студийной заставкой.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Сделай короткий научпоп-фильм на тему, которую я укажу."
+        ]
+      }
+    }
+  }
+}
